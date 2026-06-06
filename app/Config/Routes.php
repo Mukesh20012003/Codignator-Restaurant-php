@@ -1,0 +1,8 @@
+<?php
+
+use CodeIgniter\Router\RouteCollection;
+
+/** @var RouteCollection $routes */
+$routes->get('/', 'Home::index');
+$routes->get('api/orders', 'Orders::index');
+$routes->get('cart', 'CartController::index');
